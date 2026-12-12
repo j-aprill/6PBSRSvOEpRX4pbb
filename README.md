@@ -39,7 +39,7 @@ The data set was small, clean, and already encoded into numerical data.
 ## 🛠️ Tech Stack & Libraries
 
 * **Language:** Python
-* **Machine Learning & Stats:** Scikit-Learn, Statsmodels
+* **Machine Learning & Stats:** Scikit-Learn
 * **Data Processing & Analysis:** Pandas, NumPy
 * **Visualization:** Matplotlib, Seaborn
 * **Environment:** Jupyter Notebook
