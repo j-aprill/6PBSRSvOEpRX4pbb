@@ -1,4 +1,4 @@
-# 📊 Predictive Classification with Logistic Regression and KNN (`Logistic_Final.ipynb`, 'KNN_Model.ipynb' )
+# 📊 Predictive Classification with Logistic Regression and KNN (Logistic_Final.ipynb, KNN_Model.ipynb)
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 [![Machine Learning](https://img.shields.io/badge/Scikit--Learn-Logistic%20Regression-orange.svg)](https://scikit-learn.org/)
