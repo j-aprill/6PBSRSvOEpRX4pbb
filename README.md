@@ -1,18 +1,17 @@
-# 📊 Predictive Classification with Logistic Regression (`Logistic_Final.ipynb`)
+# 📊 Predictive Classification with Logistic Regression and KNN (`Logistic_Final.ipynb`, 'KNN_Model.opynb')
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 [![Machine Learning](https://img.shields.io/badge/Scikit--Learn-Logistic%20Regression-orange.svg)](https://scikit-learn.org/)
 [![Status](https://img.shields.io/badge/Status-Complete-success.svg)]()
 
-> A structured machine learning classification pipeline built using **Logistic Regression** to model binary outcomes, emphasizing feature interpretation, performance optimization, and robust evaluation metrics.
+> This is a structured machine learning classification model built using **Logistic Regression** to model binary outcomes, emphasizing feature interpretation, and evaluation metrics. A **K Nearest Neighbor** Model was also built to compare, but the logistic regression was the model chosen as the final model as it was a better fit for the business's needs. 
 
 ---
 
 ## 🎯 Executive Summary
-* **Project Overview:** This project utilizes a logistic regression model to predict happy customers for an e-commerce company. The model suggests that products arriving on-time and satisfaction with the currier have a positive impact on customer happiness. The price of the item did not have a significant impact on the model
-* **Core Technical Competency:** End-to-end classification pipeline implementation using Python, Pandas, Scikit-Learn, and Statsmodels.
-* **Statistical Rigor & Interpretability:** Leveraged coefficient analysis and odds ratios to extract actionable business insights from feature weights.
-* **Model Evaluation Strategy:** Went beyond basic accuracy by evaluating models using **Precision, Recall, and F1-Score** to handle classification trade-offs effectively.
+* **Project Overview:** This project utilizes a logistic regression model to predict happy customers for an e-commerce company. The model suggests that products arriving on-time and satisfaction with the currier have a positive impact on customer happiness. The price of the item did not have a significant impact on the model. 
+* **Core Technical Competency:** End-to-end logistic regression and KNN classification pipelines implemented using Python, Pandas, Scikit-Learn. Matplotlib was used for data visualization.
+* **Metrics & Interpretability:** Each of these models uses cross validation on this small dataset to address issues of data overfitting. Accuracy is the primary metric used for model evaluation, but Precision, Recall, and F1 scores are also reported. For the logistic regression feature importance is charted and examined as well as the logits.
 
 ---
 
